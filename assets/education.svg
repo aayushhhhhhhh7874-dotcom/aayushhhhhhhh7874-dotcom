@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="412" viewBox="0 0 1200 412" role="img" aria-label="Education: UPES B.Tech CSE 2023-2027; Shakya Muni College 2021-2023; DAV Public School 2020-2021">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
+    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    .in{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+    @keyframes ring{from{transform:scale(.5);opacity:.7}to{transform:scale(2.3);opacity:0}}
+    .live{animation:blink 1.5s ease-in-out infinite}
+    @keyframes blink{50%{opacity:.25}}
+    .orb{animation:drift 11s ease-in-out infinite}
+    @keyframes drift{50%{transform:translate(-40px,30px)}}
+    .chip text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif;font-size:15px;font-weight:600}
+  </style>
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F97316"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13152E"/><stop offset=".6" stop-color="#0B1020"/><stop offset="1" stop-color="#0A1B2C"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F97316"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#C2410C" flood-opacity=".25"/></filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".06"/></pattern>
+    <radialGradient id="orbO"><stop offset="0" stop-color="#F97316" stop-opacity=".28"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbC"><stop offset="0" stop-color="#06B6D4" stop-opacity=".25"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F97316"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  </defs>
+  <linearGradient id="hl" x1="260" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F97316" stop-opacity=".7"/><stop offset=".6" stop-color="#06B6D4" stop-opacity=".35"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></linearGradient>
+  <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#F97316">06</text>
+  <text x="34" y="40" class="m" font-size="20" fill="#06B6D4">/</text>
+  <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">Education</text>
+  <line x1="260" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
+  <line class="sweep" x1="260" y1="31" x2="1196" y2="31" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+  <line x1="30" y1="78" x2="1170" y2="78" stroke="url(#rail)" stroke-width="0"/>
+  <g class="in" style="animation-delay:0.00s">
+    <g filter="url(#sh)"><rect x="2" y="76" width="388" height="330" rx="20" fill="url(#bg)"/></g>
+    <rect x="2" y="76" width="388" height="330" rx="20" fill="none" stroke="#F97316" stroke-opacity=".8" stroke-width="1.5"/>
+    <rect x="2" y="76" width="388" height="5" rx="2.5" fill="#F97316"/>
+    <circle class="ring" cx="54" cy="134" r="22" fill="#F97316" style="animation-delay:-0.0s"/>
+    <circle cx="54" cy="134" r="26" fill="#F97316" fill-opacity=".18" stroke="#F97316" stroke-width="2"/>
+    <path d="M39 131l15-8 15 8-15 8z" fill="#fff"/><path d="M45 135v7c3 3 15 3 18 0v-7" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M67 132v10" stroke="#fff" stroke-width="2"/>
+    <rect x="280" y="116" width="86" height="28" rx="14" fill="#F97316" fill-opacity=".12" stroke="#F97316" stroke-opacity=".6"/><text x="323" y="135" class="s" font-size="12.5" font-weight="800" fill="#FDBA74" text-anchor="middle" letter-spacing="1">CURRENT</text>
+    <text x="28" y="198" class="s" font-size="21" font-weight="800" fill="#F1F5F9">University of Petroleum &amp;</text>
+    <text x="28" y="225" class="s" font-size="21" font-weight="800" fill="#F1F5F9">Energy Studies (UPES)</text>
+    <text x="28" y="254" class="s" font-size="16" font-weight="600" fill="#FDBA74">B.Tech · Computer Science &amp; Engg.</text>
+    <text x="28" y="277" class="s" font-size="16" font-weight="600" fill="#FDBA74">AIML Honours · Dehradun</text>
+    <line x1="28" y1="348" x2="364" y2="348" stroke="#1C2347"/>
+    <text x="28" y="380" class="m" font-size="14" fill="#94A3B8">2023 – 2027</text>
+    <rect x="255" y="360" width="109" height="30" rx="15" fill="#F97316" fill-opacity=".14"/><text x="310" y="380" class="s" font-size="15" font-weight="700" fill="#FDBA74" text-anchor="middle">CGPA 7.32</text>
+  </g>
+  <g class="in" style="animation-delay:0.18s">
+    <g filter="url(#sh)"><rect x="406" y="76" width="388" height="330" rx="20" fill="url(#bg)"/></g>
+    <rect x="406" y="76" width="388" height="330" rx="20" fill="none" stroke="#22D3EE" stroke-opacity=".35" stroke-width="1.5"/>
+    <rect x="406" y="76" width="388" height="5" rx="2.5" fill="#22D3EE"/>
+    <circle class="ring" cx="458" cy="134" r="22" fill="#22D3EE" style="animation-delay:-0.7s"/>
+    <circle cx="458" cy="134" r="26" fill="#22D3EE" fill-opacity=".18" stroke="#22D3EE" stroke-width="2"/>
+    <path d="M443 131l15-8 15 8-15 8z" fill="#fff"/><path d="M449 135v7c3 3 15 3 18 0v-7" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M471 132v10" stroke="#fff" stroke-width="2"/>
+    <text x="432" y="198" class="s" font-size="21" font-weight="800" fill="#F1F5F9">Shakya Muni College</text>
+    <text x="432" y="227" class="s" font-size="16" font-weight="600" fill="#67E8F9">Senior Secondary (XII) · BSEB</text>
+    <text x="432" y="250" class="s" font-size="16" font-weight="600" fill="#67E8F9">Gaya, Bihar</text>
+    <text x="432" y="277" class="s" font-size="15" fill="#CBD5E1">Higher secondary education</text>
+    <line x1="432" y1="348" x2="768" y2="348" stroke="#1C2347"/>
+    <text x="432" y="380" class="m" font-size="14" fill="#94A3B8">2021 – 2023</text>
+    <rect x="641" y="360" width="127" height="30" rx="15" fill="#22D3EE" fill-opacity=".14"/><text x="704" y="380" class="s" font-size="15" font-weight="700" fill="#67E8F9" text-anchor="middle">XII · 77.6%</text>
+  </g>
+  <g class="in" style="animation-delay:0.36s">
+    <g filter="url(#sh)"><rect x="810" y="76" width="388" height="330" rx="20" fill="url(#bg)"/></g>
+    <rect x="810" y="76" width="388" height="330" rx="20" fill="none" stroke="#F472B6" stroke-opacity=".35" stroke-width="1.5"/>
+    <rect x="810" y="76" width="388" height="5" rx="2.5" fill="#F472B6"/>
+    <circle class="ring" cx="862" cy="134" r="22" fill="#F472B6" style="animation-delay:-1.4s"/>
+    <circle cx="862" cy="134" r="26" fill="#F472B6" fill-opacity=".18" stroke="#F472B6" stroke-width="2"/>
+    <path d="M847 131l15-8 15 8-15 8z" fill="#fff"/><path d="M853 135v7c3 3 15 3 18 0v-7" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M875 132v10" stroke="#fff" stroke-width="2"/>
+    <text x="836" y="198" class="s" font-size="21" font-weight="800" fill="#F1F5F9">DAV Public School</text>
+    <text x="836" y="227" class="s" font-size="16" font-weight="600" fill="#F9A8D4">Secondary (X) · CBSE</text>
+    <text x="836" y="250" class="s" font-size="16" font-weight="600" fill="#F9A8D4">Gaya, Bihar</text>
+    <text x="836" y="277" class="s" font-size="15" fill="#CBD5E1">Secondary schooling</text>
+    <line x1="836" y1="348" x2="1172" y2="348" stroke="#1C2347"/>
+    <text x="836" y="380" class="m" font-size="14" fill="#94A3B8">2020 – 2021</text>
+    <rect x="1063" y="360" width="109" height="30" rx="15" fill="#F472B6" fill-opacity=".14"/><text x="1118" y="380" class="s" font-size="15" font-weight="700" fill="#F9A8D4" text-anchor="middle">X · 75.6%</text>
+  </g>
+</svg>
