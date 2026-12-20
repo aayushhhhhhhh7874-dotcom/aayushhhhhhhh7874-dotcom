@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Research publication: Hybrid Metaheuristic Optimization for Enhanced Coverage and Connectivity in WSNs, IEEE CICN-2025, NIT Goa">
+  <style>
+    .s{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif}
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,'SF Mono',Menlo,'DejaVu Sans Mono',monospace}
+    .sweep{stroke-dasharray:90 1400;animation:sweep 4s linear infinite}
+    @keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    .in{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+    @keyframes ring{from{transform:scale(.5);opacity:.7}to{transform:scale(2.3);opacity:0}}
+    .live{animation:blink 1.5s ease-in-out infinite}
+    @keyframes blink{50%{opacity:.25}}
+    .orb{animation:drift 11s ease-in-out infinite}
+    @keyframes drift{50%{transform:translate(-40px,30px)}}
+    .chip text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Ubuntu,Arial,sans-serif;font-size:15px;font-weight:600}
+    .cov{transform-box:fill-box;transform-origin:center;animation:cov 3.2s ease-in-out infinite}
+    @keyframes cov{50%{transform:scale(1.18);fill-opacity:.14}}
+    .pk{stroke-dasharray:8 160;animation:pk 2s linear infinite}
+    @keyframes pk{from{stroke-dashoffset:168}to{stroke-dashoffset:0}}
+  </style>
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F97316"/><stop offset="1" stop-color="#06B6D4"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#13152E"/><stop offset=".6" stop-color="#0B1020"/><stop offset="1" stop-color="#0A1B2C"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F97316"/><stop offset=".5" stop-color="#232B55"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#C2410C" flood-opacity=".25"/></filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity=".06"/></pattern>
+    <radialGradient id="orbO"><stop offset="0" stop-color="#F97316" stop-opacity=".28"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbC"><stop offset="0" stop-color="#06B6D4" stop-opacity=".25"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="title" x1="40" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FDBA74"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+    <clipPath id="clip"><rect x="2" y="76" width="1196" height="320" rx="22"/></clipPath>
+  </defs>
+  <linearGradient id="hl" x1="440" y1="0" x2="1196" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F97316" stop-opacity=".7"/><stop offset=".6" stop-color="#06B6D4" stop-opacity=".35"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></linearGradient>
+  <text x="4" y="40" class="m" font-size="20" font-weight="700" fill="#F97316">04</text>
+  <text x="34" y="40" class="m" font-size="20" fill="#06B6D4">/</text>
+  <text x="58" y="42" class="s" font-size="31" font-weight="800" fill="url(#hg)">Research Publication</text>
+  <line x1="440" y1="31" x2="1196" y2="31" stroke="url(#hl)" stroke-width="2"/>
+  <line class="sweep" x1="440" y1="31" x2="1196" y2="31" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+  <g filter="url(#sh)"><rect x="2" y="76" width="1196" height="320" rx="22" fill="url(#bg)"/></g>
+  <rect x="2" y="76" width="1196" height="320" rx="22" fill="none" stroke="url(#frame)" stroke-width="1.5" stroke-opacity=".85"/>
+  <g clip-path="url(#clip)"><rect x="2" y="76" width="1196" height="320" fill="url(#dots)"/><circle class="orb" cx="1020" cy="240" r="240" fill="url(#orbC)"/></g>
+  <g class="s">
+    <rect x="40" y="104" width="334" height="34" rx="17" fill="#3B82F6" fill-opacity=".1" stroke="#3B82F6" stroke-opacity=".5"/>
+    <circle class="live" cx="60" cy="121" r="5" fill="#3B82F6"/>
+    <text x="74" y="126.5" class="s" font-size="13.5" font-weight="700" fill="#93C5FD" letter-spacing=".6">IEEE  ·  PRESENTED DEC 2025</text>
+    <text x="40" y="190" font-size="29" font-weight="800" fill="#F1F5F9">Hybrid Metaheuristic Optimization for</text>
+    <text x="40" y="226" font-size="29" font-weight="800" fill="url(#title)">Enhanced Coverage &amp; Connectivity in WSNs</text>
+    <text x="40" y="266" font-size="17.5" fill="#94A3B8">17th IEEE International Conference on Computational Intelligence</text>
+    <text x="40" y="290" font-size="17.5" fill="#94A3B8">and Communication Networks (CICN-2025)  ·  NIT Goa, India</text>
+  </g>
+    <g class="chip" text-anchor="middle">
+      <rect x="40" y="324" width="189" height="34" rx="10" fill="#3B82F6" fill-opacity=".16" stroke="#3B82F6"/><text x="134" y="346" fill="#93C5FD">Paper ID 1571192768</text>
+      <rect x="239" y="324" width="146" height="34" rx="10" fill="#F97316" fill-opacity=".16" stroke="#F97316"/><text x="312" y="346" fill="#FDBA74">Metaheuristics</text>
+      <rect x="395" y="324" width="129" height="34" rx="10" fill="#22D3EE" fill-opacity=".16" stroke="#22D3EE"/><text x="460" y="346" fill="#67E8F9">Optimization</text>
+      <rect x="534" y="324" width="232" height="34" rx="10" fill="#F472B6" fill-opacity=".16" stroke="#F472B6"/><text x="650" y="346" fill="#F9A8D4">Wireless Sensor Networks</text>
+    </g>
+  <g>
+    <circle class="cov" cx="870" cy="150" r="46" fill="#22D3EE" fill-opacity=".07" stroke="#22D3EE" stroke-opacity=".25" style="animation-delay:-0.0s"/>
+    <circle class="cov" cx="960" cy="120" r="46" fill="#22D3EE" fill-opacity=".07" stroke="#22D3EE" stroke-opacity=".25" style="animation-delay:-0.4s"/>
+    <circle class="cov" cx="1060" cy="150" r="46" fill="#22D3EE" fill-opacity=".07" stroke="#22D3EE" stroke-opacity=".25" style="animation-delay:-0.8s"/>
+    <circle class="cov" cx="1130" cy="230" r="46" fill="#22D3EE" fill-opacity=".07" stroke="#22D3EE" stroke-opacity=".25" style="animation-delay:-1.2s"/>
+    <circle class="cov" cx="1050" cy="320" r="46" fill="#22D3EE" fill-opacity=".07" stroke="#22D3EE" stroke-opacity=".25" style="animation-delay:-1.6s"/>
+    <circle class="cov" cx="940" cy="330" r="46" fill="#22D3EE" fill-opacity=".07" stroke="#22D3EE" stroke-opacity=".25" style="animation-delay:-2.0s"/>
+    <circle class="cov" cx="860" cy="260" r="46" fill="#22D3EE" fill-opacity=".07" stroke="#22D3EE" stroke-opacity=".25" style="animation-delay:-2.4s"/>
+    <g fill="none" stroke="#3B4470" stroke-width="1.6"><path d="M870 150L960 120"/><path d="M960 120L1060 150"/><path d="M1060 150L1130 230"/><path d="M1130 230L1050 320"/><path d="M1050 320L940 330"/><path d="M940 330L860 260"/><path d="M860 260L870 150"/><path d="M980 230L870 150"/><path d="M980 230L1060 150"/><path d="M980 230L1050 320"/><path d="M980 230L860 260"/><path d="M960 120L980 230"/><path d="M940 330L980 230"/></g>
+    <g fill="none" stroke="#F97316" stroke-width="2.5" stroke-linecap="round"><path class="pk" d="M870 150L980 230" style="animation-delay:-0.00s"/><path class="pk" d="M1060 150L980 230" style="animation-delay:-0.70s"/><path class="pk" d="M1050 320L980 230" style="animation-delay:-1.40s"/><path class="pk" d="M860 260L980 230" style="animation-delay:-2.10s"/><path class="pk" d="M960 120L980 230" style="animation-delay:-0.35s"/><path class="pk" d="M940 330L980 230" style="animation-delay:-1.75s"/></g>
+    <circle cx="870" cy="150" r="7" fill="#0B1020" stroke="#22D3EE" stroke-width="3"/>
+    <circle cx="960" cy="120" r="7" fill="#0B1020" stroke="#22D3EE" stroke-width="3"/>
+    <circle cx="1060" cy="150" r="7" fill="#0B1020" stroke="#22D3EE" stroke-width="3"/>
+    <circle cx="1130" cy="230" r="7" fill="#0B1020" stroke="#22D3EE" stroke-width="3"/>
+    <circle cx="1050" cy="320" r="7" fill="#0B1020" stroke="#22D3EE" stroke-width="3"/>
+    <circle cx="940" cy="330" r="7" fill="#0B1020" stroke="#22D3EE" stroke-width="3"/>
+    <circle cx="860" cy="260" r="7" fill="#0B1020" stroke="#22D3EE" stroke-width="3"/>
+    <circle class="ring" cx="980" cy="230" r="14" fill="#F97316"/><rect x="966" y="216" width="28" height="28" rx="7" fill="#2A1608" stroke="#F97316" stroke-width="3"/>
+    <text x="980" y="276" class="m" font-size="12" fill="#FDBA74" text-anchor="middle">sink</text>
+  </g>
+</svg>
